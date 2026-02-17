@@ -1,0 +1,138 @@
+ <!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Form</title>
+    </head>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        header{
+            background-color: rgb(0, 0, 255);
+            height: 100px;
+            text-align: center;
+            
+        }
+
+    a{
+            text-decoration: none;
+            font-size: 27px;
+            color: white;
+            line-height: 100px;
+            padding: 5px;
+            box-shadow: cornflowerblue 4px 1px 1px 5px;
+        }
+        div{
+            text-align: center;
+             margin-top: 5px;
+            line-height: 25px;
+             box-shadow:  rgb(91, 255, 255) 4px 2px 6px 5px;
+            width: 350px;
+            margin-left: 5px;    
+        }
+     
+        label{
+            font-size:17px;
+            color:black;
+         
+        }
+     #id{
+        width: 100px;        
+     }
+     button{
+      margin-left: 760px;
+           box-shadow:  rgb(93, 255, 255);;
+            width:70px;
+            margin-left:290px;
+            
+     }
+     #Magaca{
+        text-transform: capitalize;
+     }
+    </style>
+    <body style="background-color: rgb(217, 255, 255);">
+        <header>
+        <a href="homepage.html">Home</a>
+        <a href="student.html">Student Form</a>
+         <a href="Appointment.html">Appointment</a>
+        <a href="emlooyee.html">Emplooyee</a>
+        <a href="paint.html">paint</a>
+        </header>
+          <h3 style="text-align: center; color: black; font-size: 28px;"><ins>Employee Registration Form</ins></h3>
+
+        <div>  
+                   
+            <label>Id:</label>
+<br>
+            <input type="number" id="Id"  placeholder="ID-ga Shaqaalaha">
+          <br>
+         <label for="">Employee Name:</label>
+                      <br>
+            <input type="text"  id="Magaca" placeholder="Magaca Shaqaalaha">
+            <br>
+            <label for="">Number:</label>
+            <br>
+            <input type="text" id="Number"  placeholder="Gali Numberka" >
+
+          <br>
+          <label for="">Taariikhda Dhalashada:</label>
+<br>
+<input type="date" id="Taariikhda">
+        <br>
+        <label for="">Salery</label>
+        <br>
+        <input type="number"  id="Salery">
+        <br>       
+    <label for="">Gender:</label>
+    <br>
+        <select id="Gender" >
+<option value="">Gender</option>
+<option value="Male">Male</option>
+<Option value="Female">Female</Option>
+          </select>
+          <br>
+        </div>
+<button onclick="myClick()">Submit</button>
+ <h3 id="soomuuji" style="color: black; font-size: 14px;"></h3>
+<script>
+         
+function myClick(){
+
+ let Id = document.getElementById("Id").value;
+ let Magaca = document.getElementById("Magaca").value;
+ let Number = document.getElementById("Number").value;
+ let Taariikhda=document.getElementById("Taariikhda").value
+ let Gender = document.getElementById("Gender").value;
+ let Salery=document.getElementById("Salery").value;
+
+ let soomuuji=document.getElementById("soomuuji");
+
+ if (Salery < 100) {
+     alert("qiimaha mala qaadan karo!");
+     return; 
+ }
+
+
+ if (!Number.startsWith("61")) {
+     alert("Fadlan Number Hormuud gali ");
+     return;
+
+ }
+
+ soomuuji.innerHTML=(
+     "Id: " + Id + "<br>" +
+     "Magaca: " + Magaca + "<br>" +
+     "Number: " + Number + "<br>" +
+     "Taariikhda: " + Taariikhda + "<br>" +
+     "Salery: " + Salery + "<br>" +
+     "Gender: " + Gender
+ );
+
+}
+
+
+</script>
+
+    </body>
+</html>

@@ -1,0 +1,146 @@
+ <!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Form</title>
+    </head>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        header{
+            background-color: rgb(0, 0, 255);
+            height: 100px;
+            text-align: center;
+            
+        }
+        body{
+            background-color: rgb(217, 255, 255);
+            font-family: Arial, sans-serif;
+        }
+    a{
+            text-decoration: none;
+            font-size: 27px;
+            color: white;
+            line-height: 100px;
+            padding: 5px;
+            box-shadow: cornflowerblue 4px 1px 1px 5px;
+        }
+        div{
+            text-align: center;
+             margin-top: 10px;
+            line-height: 25px;
+             box-shadow: cornflowerblue 4px 2px 6px 5px;
+            width: 350px;
+            margin-left: 465px;    
+        }
+     
+        label{
+            font-size:17px;
+            color: rgb(2, 88, 248);
+         
+        }
+       
+     #id{
+        width: 100px;        
+     }
+     button{
+      margin-left: 760px;
+           box-shadow: cornflowerblue 4px 2px 6px 5px;
+            width:70px;
+            margin-left: 680px;
+            
+     }
+     #Student{
+        text-transform: capitalize;
+     }
+    </style>
+    <body>
+        <header>
+        <a href="homepage.html">Home</a>
+        <a href="student.html">Student Form</a>
+         <a href="Appointment.html">Appointment</a>
+        <a href="emlooyee.html">Emplooyee</a>
+    
+        <a href="paint.html">paint</a>
+        </header>
+             <h3 style="text-align: center; color: black; font-size: 30px;"><ins>Student Registration Form</ins></h3>
+
+        <div>  
+                   
+            <label>Id:</label>
+<br>
+            <input type="number" id="Id"  placeholder="id">
+          <br>
+         <label for="">Student Name:</label>
+                      <br>
+            <input type="text"  id="Student" placeholder="Gali Magca">
+            <br>
+            <label for="">Number:</label>
+            <br>
+            <input type="text" id="Number"  placeholder="Gali Numberka" >
+          <br>
+          <label for="">Class:</label>
+          <br>
+          <select  id="Class" >
+            <option value="">Classes</option>
+            <option value="F1">F1</option>
+            <option value="F2">F2</option>
+            <option value="F3">F3</option>
+            <option value="F4">F4</option>
+          </select>
+          <br>
+          <label for="">Age:</label>
+<br>
+<input type="number" id="Age" placeholder="Gali tirada sanadka">
+        <br>       
+    <label for="">Gender:</label>
+    <br>
+        <select id="Gender" >
+<option value="">Gender</option>
+<option value="Male">Male</option>
+<Option value="Female">Female</Option>
+          </select>
+          <br>
+        </div>
+<button onclick="myClick()">Submit</button>
+   <h3 id="soomuuji" style="color: black; font-size: 14px;"></h3>
+
+<script>
+function myClick(){
+
+ let Id = document.getElementById("Id").value;
+ let Student = document.getElementById("Student").value;
+ let Number = document.getElementById("Number").value;
+ let Class = document.getElementById("Class").value; 
+ let Age = document.getElementById("Age").value;
+ let Gender = document.getElementById("Gender").value;
+ let soomuuji=document.getElementById("soomuuji");
+ if (Age < 16) {
+     alert("Ardaygu waa ka yar yahay 15 sano!");
+     return; 
+ }
+
+
+ if (!Number.startsWith("61")) {
+     alert("Fadlan Number Hormuud gali ");
+     return;
+
+ }
+
+ soomuuji.innerHTML=(
+     "Id: " + Id + "<br>" +
+     "Student: " + Student + "<br>" +
+     "Number: " + Number + "<br>" +
+     "Class: " + Class + "<br>" +
+     "Age: " + Age + "<br>" +
+     "Gender: " + Gender
+ );
+
+}
+
+
+</script>
+
+    </body>
+</html>
